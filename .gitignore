@@ -1,0 +1,4 @@
+dineroIV/
+*.o
+*.exe
+__pycache__/
